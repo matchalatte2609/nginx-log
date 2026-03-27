@@ -2,7 +2,7 @@
 
 A bash script that analyzes Nginx access logs and provides a summary of key metrics.
 
-Project URL: https://github.com/matchalatte2609/nginx-log
+Project URL: https://roadmap.sh/projects/nginx-log-analyser?fl=0
 
 ## Features
 
